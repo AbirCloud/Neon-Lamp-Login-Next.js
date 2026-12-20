@@ -31,8 +31,8 @@ An interactive, physics-driven **Neon Lamp Login & Sign-Up UI** built with **Nex
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/AbirCloud/neon-lamp-login.git
-   cd neon-lamp-login
+   git clone https://github.com/AbirCloud/Neon-Lamp-Login-Next.js.git
+   cd Neon-Lamp-Login-Next.js
    ```
 
 2. **Install dependencies**
